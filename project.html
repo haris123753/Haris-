@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+  text-align: center;
+  background: linear-gradient(135deg, #088036, #087e2b);
+  color: white;
+  padding: 10px 20px;
+  font-family: 'Poppins', sans-serif;
+  border-radius:  20px 20px;
+  width: 200px  200px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #f0f0f0;
+}
+
+/* ===== Image Styling ===== */
+img {
+  width: 100%;
+  max-width: 320px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border:5px solid firebrick
+}
+
+img:hover {
+  transform: scale(1.05) rotate(-2deg);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+    section {
+      padding: 20px;
+      margin: 10px auto;
+      max-width: 800px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: rgb(28, 102, 33);
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    th {
+      background: rgb(28, 102, 33);
+      color: white;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form input[type="submit"] {
+      background:rgb(28, 102, 33);
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form input[type="submit"]:hover {
+      background: rgb(28, 102, 33);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: rgb(28, 102, 33);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Haris khan</h1>
+    <p>Full Stack Web Developer</p>
+    <img src="Haris.jpg" width="280">
+    <hr>
+  </header>
+
+  <!-- About Me -->
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! I am a passionate web developer with skills in <b>HTML, CSS, JavaScript</b> and <i>ReactJS</i>. 
+       I love building creative and modern websites.</p>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+    </ul>
+  </section>
+
+  <!-- Education Table -->
+  <section>
+    <h2>Education</h2>
+    <table border="1" cellpadding="10">
+      <tr>
+        <th>Year</th>
+        <th>Degree</th>
+        <th>Institute</th>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Matric</td>
+        <td>Government High School No 1 (G.H.S)</td>
+      </tr>
+      <tr>
+        <td>2026</td>
+        <td>Intermediate</td>
+        <td> Khaber Model Collige(KMC)</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+    <ol>
+      <li>Portfolio Website</li>
+      <li>Restaurant Menu Page</li>
+      <li>Blog Website</li>
+    </ol>
+  </section>
+
+  <!-- Contact Form -->
+  <section>
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <hr>
+    <p>&copy; 2025 John Doe | Connect with me on 
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+ 
+
+</body>
+</html>
